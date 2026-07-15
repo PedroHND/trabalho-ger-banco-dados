@@ -1,0 +1,288 @@
+sk_classificacao,gravidade,criterio_confirmacao,evolucao_caso,sorotipo,internacao
+1,Dengue leve,Laboratorial,Cura,,Não
+2,Dengue leve,Clínico-epidemiológico,Cura,,
+3,Dengue leve,Clínico-epidemiológico,Cura,,Não
+4,Dengue leve,Clínico-epidemiológico,Ignorado,,Não
+5,Dengue leve,Laboratorial,Ignorado,,Não
+6,Dengue leve,Laboratorial,Cura,,
+7,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,,
+8,Dengue leve,Clínico-epidemiológico,Cura,,Sim
+9,Dengue leve,Clínico-epidemiológico,Cura,,Ignorado
+10,Dengue leve,Clínico-epidemiológico,Ignorado,,
+11,Dengue leve,Laboratorial,Ignorado,,
+12,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,,Não
+13,Dengue com sinais de alarme,Laboratorial,Cura,,
+14,Dengue leve,Clínico-epidemiológico,,,
+15,Dengue leve,Clínico-epidemiológico,,,Não
+16,Dengue com sinais de alarme,Laboratorial,,,Sim
+17,Dengue leve,Laboratorial,Cura,,Sim
+18,Dengue com sinais de alarme,Laboratorial,Cura,,Sim
+19,Dengue leve,Clínico-epidemiológico,,,Ignorado
+20,Dengue leve,Laboratorial,Cura,1.0,
+21,Dengue leve,Laboratorial,,,
+22,Dengue leve,Laboratorial,Cura,4.0,Não
+23,Dengue leve,Em investigação,Ignorado,,Não
+24,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,,Sim
+25,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,,Ignorado
+26,Dengue com sinais de alarme,Laboratorial,Cura,,Ignorado
+27,Dengue com sinais de alarme,Em investigação,,,Sim
+28,Dengue leve,Laboratorial,Cura,,Ignorado
+29,Dengue com sinais de alarme,Em investigação,Cura,,
+30,Dengue leve,Laboratorial,Cura,1.0,Não
+31,Dengue leve,Clínico-epidemiológico,,,Sim
+32,Dengue grave,Clínico-epidemiológico,Cura,,Ignorado
+33,Dengue grave,Em investigação,Cura,,
+34,Dengue leve,Laboratorial,Ignorado,,Ignorado
+35,Dengue leve,Laboratorial,,,Não
+36,Dengue grave,Laboratorial,,,Sim
+37,Dengue leve,Laboratorial,,,Sim
+38,Dengue com sinais de alarme,Laboratorial,Cura,,Não
+39,Dengue com sinais de alarme,Laboratorial,Cura,1.0,Não
+40,Dengue leve,Laboratorial,Óbito por outra causa,,Sim
+41,Dengue com sinais de alarme,Laboratorial,,,Não
+42,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,,Sim
+43,Dengue grave,Laboratorial,Óbito pelo agravo,4.0,Sim
+44,Dengue com sinais de alarme,Clínico-epidemiológico,,,Sim
+45,Dengue grave,Laboratorial,Óbito pelo agravo,,Sim
+46,Dengue leve,Laboratorial,Ignorado,,Sim
+47,Dengue leve,Laboratorial,Cura,1.0,Sim
+48,Dengue com sinais de alarme,Em investigação,,,Não
+49,Dengue leve,Laboratorial,,1.0,Não
+50,Dengue grave,Em investigação,,,Sim
+51,Dengue com sinais de alarme,Em investigação,Cura,,Sim
+52,Dengue grave,Clínico-epidemiológico,Cura,,Não
+53,Dengue grave,Clínico-epidemiológico,Cura,,
+54,Dengue leve,Laboratorial,Óbito pelo agravo,,Não
+55,Dengue grave,Em investigação,,,Ignorado
+56,Dengue grave,Clínico-epidemiológico,Cura,,Sim
+57,Dengue leve,Em investigação,,,Não
+58,Dengue leve,Em investigação,,,Sim
+59,Dengue leve,Em investigação,Cura,,Não
+60,Dengue grave,Em investigação,Óbito pelo agravo,,Sim
+61,Dengue com sinais de alarme,Laboratorial,,,
+62,Dengue leve,Laboratorial,Ignorado,1.0,Não
+63,Dengue grave,Em investigação,,,
+64,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,,
+65,Dengue grave,Laboratorial,Cura,,
+66,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,,Sim
+67,Dengue grave,Laboratorial,Óbito pelo agravo,,Não
+68,Dengue leve,Laboratorial,,1.0,
+69,Dengue grave,Em investigação,Cura,,Ignorado
+70,Dengue grave,Laboratorial,Óbito pelo agravo,,
+71,Dengue com sinais de alarme,Em investigação,Ignorado,,Sim
+72,Dengue grave,Clínico-epidemiológico,,,Não
+73,Dengue grave,Laboratorial,Cura,,Sim
+74,Dengue leve,Em investigação,Ignorado,,Ignorado
+75,Dengue com sinais de alarme,Clínico-epidemiológico,,,
+76,Dengue com sinais de alarme,Em investigação,Cura,,Ignorado
+77,Dengue grave,Clínico-epidemiológico,Ignorado,,Sim
+78,Dengue leve,Em investigação,Cura,,Sim
+79,Dengue com sinais de alarme,Laboratorial,,1.0,Sim
+80,Dengue leve,Laboratorial,Cura,1.0,Ignorado
+81,Dengue grave,Laboratorial,Óbito por outra causa,,Sim
+82,Dengue com sinais de alarme,Em investigação,Cura,,Não
+83,Dengue leve,Clínico-epidemiológico,Óbito por outra causa,,Sim
+84,Dengue leve,Clínico-epidemiológico,Ignorado,,Ignorado
+85,Dengue grave,Em investigação,Óbito por outra causa,,
+86,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,,Ignorado
+87,Dengue leve,Em investigação,Cura,,Ignorado
+88,Dengue leve,Clínico-epidemiológico,Ignorado,,Sim
+89,Dengue grave,Clínico-epidemiológico,Óbito por outra causa,,Sim
+90,Dengue leve,Em investigação,Cura,,
+91,Dengue com sinais de alarme,Laboratorial,Óbito pelo agravo,,Sim
+92,Dengue com sinais de alarme,Laboratorial,Óbito pelo agravo,,Não
+93,Dengue grave,Laboratorial,Cura,1.0,
+94,Dengue com sinais de alarme,Clínico-epidemiológico,,,Não
+95,Dengue leve,Clínico-epidemiológico,Cura,1.0,Não
+96,Dengue grave,Em investigação,,,Não
+97,Dengue leve,Laboratorial,Óbito por outra causa,,Não
+98,Dengue leve,Laboratorial,,,Ignorado
+99,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,,Não
+100,Dengue leve,Em investigação,,,
+101,Dengue com sinais de alarme,Em investigação,,,
+102,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,,Não
+103,Dengue leve,Laboratorial,Óbito pelo agravo,,Sim
+104,Dengue grave,Em investigação,Cura,,Não
+105,Dengue leve,Clínico-epidemiológico,Óbito pelo agravo,,Sim
+106,Dengue grave,Laboratorial,Cura,,Ignorado
+107,Dengue grave,Laboratorial,Ignorado,,Sim
+108,Dengue com sinais de alarme,Em investigação,,,Ignorado
+109,Dengue com sinais de alarme,Laboratorial,Cura,1.0,Sim
+110,Dengue leve,Em investigação,Ignorado,,Sim
+111,Dengue grave,Laboratorial,Cura,,Não
+112,Dengue grave,Clínico-epidemiológico,,,Sim
+113,Dengue leve,Laboratorial,Cura,2.0,Não
+114,Dengue com sinais de alarme,Laboratorial,Cura,2.0,Sim
+115,Dengue grave,Em investigação,Ignorado,,Sim
+116,Dengue grave,Em investigação,Cura,,Sim
+117,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,1.0,Ignorado
+118,Dengue leve,Em investigação,,,Ignorado
+119,Dengue com sinais de alarme,Laboratorial,Ignorado,,Sim
+120,Dengue com sinais de alarme,Laboratorial,Cura,2.0,Não
+121,Dengue grave,Laboratorial,Cura,2.0,Sim
+122,Dengue leve,Laboratorial,Cura,2.0,Ignorado
+123,Dengue leve,Clínico-epidemiológico,Óbito pelo agravo,,
+124,Dengue com sinais de alarme,Laboratorial,Ignorado,,Não
+125,Dengue com sinais de alarme,Laboratorial,Cura,2.0,
+126,Dengue grave,Laboratorial,Óbito pelo agravo,2.0,Sim
+127,Dengue leve,Laboratorial,Cura,2.0,Sim
+128,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,2.0,Não
+129,Dengue com sinais de alarme,Laboratorial,Ignorado,2.0,Sim
+130,Dengue leve,Laboratorial,,2.0,Não
+131,Dengue leve,Laboratorial,Ignorado,2.0,Sim
+132,Dengue leve,Laboratorial,Cura,2.0,
+133,Dengue leve,Clínico-epidemiológico,Cura,0.0,Não
+134,Dengue leve,Em investigação,Ignorado,0.0,Não
+135,Dengue leve,Em investigação,Ignorado,0.0,Sim
+136,Dengue leve,Laboratorial,Ignorado,0.0,Não
+137,Dengue leve,Laboratorial,Cura,0.0,Não
+138,Dengue leve,Laboratorial,Cura,0.0,Sim
+139,Dengue leve,,Cura,0.0,Não
+140,Dengue leve,Em investigação,,0.0,Não
+141,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,0.0,Sim
+142,Dengue leve,Laboratorial,,0.0,Não
+143,Dengue leve,Laboratorial,Ignorado,0.0,Sim
+144,Dengue leve,Clínico-epidemiológico,Cura,0.0,Sim
+145,Dengue leve,Em investigação,,0.0,Sim
+146,Dengue grave,Clínico-epidemiológico,Cura,0.0,Sim
+147,Dengue leve,Clínico-epidemiológico,Cura,0.0,Ignorado
+148,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,0.0,Não
+149,Dengue leve,Clínico-epidemiológico,Ignorado,0.0,Não
+150,Dengue grave,Laboratorial,Cura,0.0,Sim
+151,Dengue com sinais de alarme,Laboratorial,Cura,0.0,Não
+152,Dengue grave,Laboratorial,Cura,0.0,Não
+153,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,0.0,Sim
+154,Dengue com sinais de alarme,Laboratorial,Óbito pelo agravo,0.0,Sim
+155,Dengue leve,,,0.0,Não
+156,Dengue leve,Em investigação,Cura,0.0,Sim
+157,Dengue com sinais de alarme,Em investigação,Cura,0.0,Sim
+158,Dengue leve,Laboratorial,,0.0,Sim
+159,Dengue leve,Clínico-epidemiológico,Ignorado,0.0,Sim
+160,Dengue com sinais de alarme,Laboratorial,Ignorado,0.0,Sim
+161,Dengue grave,Clínico-epidemiológico,Cura,0.0,Não
+162,Dengue com sinais de alarme,Laboratorial,Cura,0.0,Sim
+163,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,0.0,Não
+164,Dengue leve,Em investigação,Cura,0.0,Não
+165,Dengue leve,Laboratorial,Óbito por outra causa,0.0,Sim
+166,Dengue leve,Clínico-epidemiológico,Ignorado,0.0,Ignorado
+167,Dengue grave,Clínico-epidemiológico,Ignorado,0.0,Não
+168,Dengue leve,Clínico-epidemiológico,,0.0,Não
+169,Dengue grave,Laboratorial,Óbito pelo agravo,0.0,Sim
+170,Dengue com sinais de alarme,Em investigação,,0.0,Sim
+171,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,0.0,Sim
+172,Dengue leve,Clínico-epidemiológico,Cura,0.0,
+173,Dengue leve,Clínico-epidemiológico,Ignorado,0.0,
+174,Dengue leve,Laboratorial,Cura,0.0,Ignorado
+175,Dengue leve,Laboratorial,Ignorado,0.0,Ignorado
+176,Dengue leve,Laboratorial,Óbito pelo agravo,0.0,Sim
+177,Dengue com sinais de alarme,Clínico-epidemiológico,,0.0,Não
+178,Dengue leve,Clínico-epidemiológico,,0.0,Sim
+179,Dengue leve,,Cura,1.0,Não
+180,Dengue leve,Laboratorial,Cura,0.0,
+181,Dengue com sinais de alarme,,,0.0,Não
+182,Dengue com sinais de alarme,,,0.0,Sim
+183,Dengue leve,Clínico-epidemiológico,Ignorado,1.0,Não
+184,Dengue com sinais de alarme,,Ignorado,0.0,Não
+185,Dengue com sinais de alarme,Em investigação,Cura,0.0,Não
+186,Dengue com sinais de alarme,,Cura,0.0,Não
+187,Dengue com sinais de alarme,Em investigação,Ignorado,0.0,Não
+188,Dengue leve,Clínico-epidemiológico,Óbito por outra causa,0.0,Sim
+189,Dengue grave,Em investigação,Cura,0.0,Não
+190,Dengue com sinais de alarme,Em investigação,,0.0,Não
+191,Dengue com sinais de alarme,Em investigação,Ignorado,0.0,Sim
+192,Dengue com sinais de alarme,Laboratorial,Óbito por outra causa,,Sim
+193,Dengue com sinais de alarme,Laboratorial,Óbito por outra causa,0.0,Sim
+194,Dengue grave,Laboratorial,Ignorado,0.0,Sim
+195,Dengue com sinais de alarme,Clínico-epidemiológico,Óbito por outra causa,0.0,Não
+196,Dengue leve,,Ignorado,0.0,Não
+197,Dengue com sinais de alarme,Laboratorial,Óbito por outra causa,0.0,Não
+198,Dengue leve,,,0.0,Sim
+199,Dengue leve,Clínico-epidemiológico,Cura,2.0,Não
+200,Dengue grave,Laboratorial,Óbito pelo agravo,0.0,Não
+201,Dengue leve,,Cura,0.0,Sim
+202,Dengue com sinais de alarme,Laboratorial,Ignorado,0.0,Não
+203,Dengue com sinais de alarme,Laboratorial,,0.0,Sim
+204,Dengue leve,Clínico-epidemiológico,Cura,4.0,Não
+205,Dengue leve,Laboratorial,,1.0,Sim
+206,Dengue com sinais de alarme,Laboratorial,,0.0,Ignorado
+207,Dengue leve,Laboratorial,,3.0,Sim
+208,Dengue com sinais de alarme,,,0.0,Ignorado
+209,Dengue leve,Em investigação,Ignorado,1.0,Não
+210,Dengue com sinais de alarme,Clínico-epidemiológico,Óbito pelo agravo,0.0,Sim
+211,Dengue leve,Laboratorial,Ignorado,2.0,Não
+212,Dengue grave,Clínico-epidemiológico,Óbito pelo agravo,0.0,Não
+213,Dengue leve,Clínico-epidemiológico,Ignorado,2.0,Não
+214,Dengue com sinais de alarme,Laboratorial,Ignorado,1.0,Não
+215,Dengue leve,Clínico-epidemiológico,,1.0,Não
+216,Dengue com sinais de alarme,Laboratorial,,0.0,Não
+217,Dengue leve,Clínico-epidemiológico,Óbito pelo agravo,0.0,Sim
+218,Dengue com sinais de alarme,Clínico-epidemiológico,,0.0,Sim
+219,Dengue com sinais de alarme,,Cura,0.0,Sim
+220,Dengue grave,Laboratorial,Óbito pelo agravo,1.0,Sim
+221,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,1.0,Sim
+222,Dengue com sinais de alarme,Laboratorial,Cura,0.0,Ignorado
+223,Dengue leve,Clínico-epidemiológico,Cura,1.0,Sim
+224,Dengue grave,Laboratorial,Cura,1.0,Não
+225,Dengue leve,Laboratorial,,1.0,Ignorado
+226,Dengue grave,Em investigação,Ignorado,0.0,Sim
+227,Dengue com sinais de alarme,Clínico-epidemiológico,Óbito pelo agravo,0.0,Não
+228,Dengue com sinais de alarme,,Ignorado,0.0,Sim
+229,Dengue grave,Em investigação,,0.0,Não
+230,Dengue com sinais de alarme,Clínico-epidemiológico,Óbito por outra causa,0.0,Sim
+231,Dengue grave,,,0.0,Não
+232,Dengue grave,Em investigação,Óbito por outra causa,0.0,Sim
+233,Dengue grave,Em investigação,,0.0,Sim
+234,Dengue leve,,,1.0,Não
+235,Dengue com sinais de alarme,Em investigação,Óbito por outra causa,0.0,Sim
+236,Dengue grave,Clínico-epidemiológico,Óbito por outra causa,0.0,Não
+237,Dengue grave,Clínico-epidemiológico,Ignorado,0.0,Sim
+238,Dengue grave,Laboratorial,Óbito pelo agravo,1.0,Não
+239,Dengue grave,Laboratorial,Cura,1.0,Sim
+240,Dengue com sinais de alarme,Laboratorial,Ignorado,0.0,
+241,Dengue grave,,Ignorado,0.0,Sim
+242,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,2.0,
+243,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,1.0,Sim
+244,Dengue leve,Laboratorial,Óbito por outra causa,0.0,Não
+245,Dengue grave,Laboratorial,Óbito por outra causa,0.0,Sim
+246,Dengue leve,Em investigação,,1.0,Não
+247,Dengue leve,Laboratorial,Ignorado,1.0,Sim
+248,Dengue grave,Laboratorial,,0.0,Sim
+249,Dengue leve,,Ignorado,0.0,Sim
+250,Dengue leve,,Cura,,Não
+251,Dengue grave,Laboratorial,Óbito pelo agravo,2.0,Não
+252,Dengue com sinais de alarme,Clínico-epidemiológico,Cura,0.0,Ignorado
+253,Dengue grave,Em investigação,Cura,0.0,Sim
+254,Dengue grave,Laboratorial,Óbito por outra causa,0.0,Não
+255,Dengue grave,Clínico-epidemiológico,,0.0,Sim
+256,Dengue leve,Clínico-epidemiológico,Óbito por outra causa,0.0,Não
+257,Dengue grave,Clínico-epidemiológico,Óbito por outra causa,0.0,Sim
+258,Dengue leve,,Cura,0.0,
+259,Dengue leve,,Cura,2.0,Não
+260,Dengue com sinais de alarme,Laboratorial,Ignorado,1.0,Sim
+261,Dengue grave,Em investigação,Ignorado,0.0,Não
+262,Dengue leve,Laboratorial,Cura,3.0,Sim
+263,Dengue leve,Laboratorial,Cura,3.0,Não
+264,Dengue com sinais de alarme,Clínico-epidemiológico,Ignorado,2.0,Sim
+265,Dengue com sinais de alarme,Laboratorial,Ignorado,2.0,Não
+266,Dengue leve,Clínico-epidemiológico,Cura,2.0,Sim
+267,Dengue leve,Em investigação,Cura,1.0,Não
+268,Dengue leve,Clínico-epidemiológico,,0.0,Ignorado
+269,Dengue leve,Laboratorial,,3.0,Não
+270,Dengue leve,Laboratorial,Óbito por outra causa,3.0,Sim
+271,Dengue leve,Laboratorial,Ignorado,3.0,Não
+272,Dengue leve,Laboratorial,,2.0,Sim
+273,Dengue leve,Laboratorial,,0.0,Ignorado
+274,Dengue com sinais de alarme,Laboratorial,,2.0,Sim
+275,Dengue leve,Clínico-epidemiológico,Ignorado,4.0,Não
+276,Dengue leve,Laboratorial,Óbito por outra causa,2.0,Sim
+277,Dengue com sinais de alarme,Laboratorial,,3.0,Sim
+278,Dengue leve,,Ignorado,0.0,Ignorado
+279,Dengue leve,,Ignorado,3.0,Não
+280,Dengue leve,,,2.0,Não
+281,Dengue com sinais de alarme,Laboratorial,Cura,3.0,Sim
+282,Dengue com sinais de alarme,Laboratorial,Cura,3.0,Não
+283,Dengue grave,Laboratorial,,2.0,Sim
+284,Dengue leve,Clínico-epidemiológico,Cura,3.0,Não
+285,Dengue leve,Em investigação,,3.0,Sim
+286,Dengue grave,Laboratorial,,0.0,Não
+287,Dengue grave,,,0.0,Sim

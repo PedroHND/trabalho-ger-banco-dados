@@ -1,0 +1,32 @@
+services:
+  pipeline:
+    build: .
+    image: dengue-dw:latest
+    container_name: dengue_dw_pipeline
+    environment:
+      # troque para "real" quando quiser extrair dados de verdade do DATASUS/IBGE
+      - MODE=real
+      # só usados quando MODE=real - comece com um intervalo pequeno para testar
+      - ANO_INICIO=2015
+      - ANO_FIM=2026
+    deploy:
+      resources:
+        limits:
+          memory: 50G
+    volumes:
+      # a pasta data/ do host fica sincronizada com a do container,
+      # então os CSVs finais (gold) aparecem direto na sua máquina
+      - ./data:/app/data
+
+  web:
+    build:
+      context: .
+      dockerfile: webapp/Dockerfile
+    image: dengue-dw-web:latest
+    container_name: dengue_dw_web
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      - pipeline

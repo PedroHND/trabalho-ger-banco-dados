@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Dengue — Data Mart</title>
+    <style>
+        body {
+            font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            background: #f4f6f8;
+            margin: 0;
+            padding: 0 24px 48px;
+            color: #1a1a1a;
+        }
+        header {
+            padding: 32px 0 16px;
+        }
+        header h1 {
+            margin: 0 0 4px;
+            font-size: 26px;
+        }
+        header p {
+            margin: 0;
+            color: #555;
+        }
+        .kpis {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 24px 0 32px;
+        }
+        .kpi-card {
+            background: white;
+            border-radius: 10px;
+            padding: 16px 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            min-width: 160px;
+            flex: 1;
+        }
+        .kpi-card .valor {
+            font-size: 28px;
+            font-weight: 700;
+            color: #b3282d;
+        }
+        .kpi-card .rotulo {
+            font-size: 13px;
+            color: #666;
+            margin-top: 4px;
+        }
+        .chart-card {
+            background: white;
+            border-radius: 10px;
+            padding: 16px 16px 0;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        .filtro-grafico {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            gap: 12px;
+            padding-bottom: 12px;
+            margin-bottom: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        .filtro-grafico .campo {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .filtro-grafico label {
+            font-size: 11px;
+            color: #666;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+        .filtro-grafico select {
+            min-width: 120px;
+            padding: 5px 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 13px;
+        }
+        .filtro-grafico select[multiple] {
+            min-height: 64px;
+        }
+        .filtro-grafico button {
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 13px;
+            border: none;
+            cursor: pointer;
+            background: #b3282d;
+            color: white;
+            height: 30px;
+        }
+        .filtro-grafico button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+        .filtro-grafico a.limpar {
+            font-size: 12px;
+            color: #666;
+            align-self: center;
+        }
+        .aviso-sem-resultado {
+            padding: 24px 0;
+            color: #666;
+            text-align: center;
+        }
+        .chart-container {
+            min-height: 80px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard de Vigilância — Dengue</h1>
+        <p>Trabalho de Integração de Dados (COM11014) · Fonte: SINAN/SUS + IBGE · Período: {{ kpis.periodo }}</p>
+    </header>
+
+    <div class="kpis">
+        <div class="kpi-card">
+            <div class="valor">{{ "{:,}".format(kpis.total_casos).replace(",", ".") }}</div>
+            <div class="rotulo">Casos confirmados</div>
+        </div>
+        <div class="kpi-card">
+            <div class="valor">{{ "{:,}".format(kpis.total_obitos).replace(",", ".") }}</div>
+            <div class="rotulo">Óbitos</div>
+        </div>
+        <div class="kpi-card">
+            <div class="valor">{{ "{:,}".format(kpis.total_internacoes).replace(",", ".") }}</div>
+            <div class="rotulo">Internações</div>
+        </div>
+        <div class="kpi-card">
+            <div class="valor">{{ kpis.municipios }}</div>
+            <div class="rotulo">Municípios cobertos</div>
+        </div>
+    </div>
+
+    {% for nome, grafico_html in graficos.items() %}
+    <div class="chart-card">
+        <form class="filtro-grafico" data-grafico="{{ nome }}">
+            <div class="campo">
+                <label>Ano (de)</label>
+                <select name="ano_inicio">
+                    <option value="">Todos</option>
+                    {% for ano in opcoes.anos %}
+                    <option value="{{ ano }}">{{ ano }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="campo">
+                <label>Ano (até)</label>
+                <select name="ano_fim">
+                    <option value="">Todos</option>
+                    {% for ano in opcoes.anos %}
+                    <option value="{{ ano }}">{{ ano }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="campo">
+                <label>Município</label>
+                <select name="municipio" multiple>
+                    {% for municipio in opcoes.municipios %}
+                    <option value="{{ municipio }}">{{ municipio }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="campo">
+                <label>Sexo</label>
+                <select name="sexo" multiple>
+                    {% for sexo in opcoes.sexos %}
+                    <option value="{{ sexo }}">{{ sexo }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="campo">
+                <label>Gravidade</label>
+                <select name="gravidade" multiple>
+                    {% for gravidade in opcoes.gravidades %}
+                    <option value="{{ gravidade }}">{{ gravidade }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <button type="submit">Aplicar</button>
+            <a class="limpar" href="#" data-grafico-limpar="{{ nome }}">Limpar</a>
+        </form>
+        <div class="chart-container" id="chart-{{ nome }}">
+            {{ grafico_html | safe }}
+        </div>
+    </div>
+    {% endfor %}
+
+    <script>
+        // Injeta e EXECUTA os <script> vindos de um HTML carregado via fetch -
+        // setar innerHTML sozinho não roda scripts (o navegador ignora por
+        // segurança), então precisamos recriar cada tag manualmente.
+        function setInnerHTMLComScripts(container, html) {
+            container.innerHTML = html;
+            container.querySelectorAll("script").forEach((antigo) => {
+                const novo = document.createElement("script");
+                for (const attr of antigo.attributes) {
+                    novo.setAttribute(attr.name, attr.value);
+                }
+                novo.textContent = antigo.textContent;
+                antigo.parentNode.replaceChild(novo, antigo);
+            });
+        }
+
+        document.querySelectorAll(".filtro-grafico").forEach((form) => {
+            const nome = form.dataset.grafico;
+            const container = document.getElementById("chart-" + nome);
+
+            form.addEventListener("submit", async (evento) => {
+                evento.preventDefault();
+                const botao = form.querySelector("button");
+                const textoOriginal = botao.textContent;
+                botao.disabled = true;
+                botao.textContent = "Carregando...";
+
+                const params = new URLSearchParams(new FormData(form));
+                try {
+                    const resposta = await fetch("/api/grafico/" + nome + "?" + params.toString());
+                    const html = await resposta.text();
+                    setInnerHTMLComScripts(container, html);
+                } catch (erro) {
+                    container.innerHTML = '<div class="aviso-sem-resultado">Erro ao atualizar o gráfico.</div>';
+                } finally {
+                    botao.disabled = false;
+                    botao.textContent = textoOriginal;
+                }
+            });
+
+            document.querySelector('[data-grafico-limpar="' + nome + '"]').addEventListener("click", async (evento) => {
+                evento.preventDefault();
+                form.reset();
+                form.requestSubmit();
+            });
+        });
+    </script>
+</body>
+</html>

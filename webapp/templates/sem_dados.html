@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Dengue — sem dados ainda</title>
+    <style>
+        body {
+            font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 32px 40px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+            max-width: 480px;
+            text-align: center;
+        }
+        code {
+            background: #eee;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Ainda não há dados no Data Mart</h2>
+        <p>Rode o pipeline primeiro para gerar as tabelas da camada Gold:</p>
+        <p><code>docker compose run pipeline</code></p>
+        <p>Depois, atualize esta página.</p>
+    </div>
+</body>
+</html>

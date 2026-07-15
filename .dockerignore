@@ -1,0 +1,9 @@
+data/
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+terraform/.terraform/
+terraform/*.tfstate*
+*.zip

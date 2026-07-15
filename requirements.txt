@@ -1,0 +1,4 @@
+pandas>=2.0,<2.2  # pysus==0.11.0 pins fastparquet<0.9.0 (max 0.8.3), que só é aceito por pandas <2.2
+numpy>=1.24
+requests>=2.31
+pysus==0.11.0

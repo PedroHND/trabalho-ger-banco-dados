@@ -1,0 +1,4 @@
+flask>=3.0
+pandas>=2.0
+plotly>=5.20
+gunicorn>=21.2
